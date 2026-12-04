@@ -18,6 +18,7 @@ Here is some `in-line code`.
 Here is something I want to **emphasise** with bold.
 
 
+## Noteworthy slide {.smaller}
 
 ::: {.callout-note}
 This is a `.callout-note`. Callouts only work in revealjs format.
