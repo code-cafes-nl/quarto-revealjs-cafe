@@ -1,0 +1,105 @@
+/*-- scss:defaults --*/
+
+//@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+@font-face { // not working - need a way to rely on local font
+    font-family: "Roboto Slab";
+    src: url('/_extensions/tudelft/RobotoSlab/RobotoSlab-Regular.ttf') format('truetype');
+}
+
+@font-face { // not working - need a way to rely on local font
+    font-family: "Arial";
+    src: url('/_extensions/tudelft/Arial/Arial\ Regular.ttf') format('truetype');
+}
+
+// TUD colours: https://www.tudelft.nl/en/tu-delft-corporate-design/components/colour
+$cyan: #00A6D6;
+$white: #FFFFFF;
+$black: #000000;
+$darkBlue: #0C2340;
+$turquoise: #00B8C8;
+$royalBlue: #0076C2;
+$lightPurple: #6F1D77;
+$pink: #EF60A3;
+$burgundy: #A50034;
+$red: #E03C31;
+$orange: #EC6842;
+$yellow: #FFB81C;
+$green: #6CC24A;
+$forestGreen: #009B77;
+$darkGrey: #5C5C5C;
+
+// fonts
+$mainFont: "Arial", sans-serif;
+$presentation-heading-font: "Roboto Slab";
+$presentation-font-size-root: 36px;
+$presentation-h1-font-size: 1rem;
+
+$headingTextShadow: none;
+$headingTextTransform: none;
+
+// colours
+$backgroundColor: $white;
+$mainColor: $black;
+$presentation-heading-color: $cyan;
+$body-color: $black;
+$link-color: $burgundy;
+$code-color: $forestGreen;
+$light-bg-code-color: $forestGreen;
+$dark-bg-code-color: $orange;
+//$code-block-border-color: $cyan; // also messes with callout borders
+
+$callout-color-note: $royalBlue;
+$callout-color-tip: $forestGreen;
+$callout-color-caution: $orange;
+$callout-color-warning: $yellow;
+$callout-color-important: $red;
+
+$selectionBackgroundColor: rgba(0, 0, 0, 0.99);
+
+/*-- scss:rules --*/
+
+strong {
+  color: $forestGreen;
+}
+
+#title-slide {
+    .title, .subtitle, .author {
+        background-color: $cyan;
+        text-align: left;
+        padding: 30px;
+        border-radius: 4px;
+      }
+    .title {
+      font-size: 5rem;
+    }
+    .subtitle {
+      font-size: 3rem;
+    }
+    .author {
+      font-size: 2rem;
+    }
+}
+
+.inverse {
+    background-color: $cyan !important;
+    a {
+      color: $yellow !important;
+    }
+    strong {
+      color: $orange;
+    }
+}
+
+.callout {
+  strong {
+    color: $black;
+  }
+}
+
+.slide-subtitle {
+    font-weight: 400;
+    display: block;
+    color:  #5C5C5C;
+}
+  

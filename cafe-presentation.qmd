@@ -1,0 +1,73 @@
+---
+title: "CAFE Presentation"
+subtitle: "presentation subtitle"
+author: "Ada Lovelace"
+format:
+  cafe-revealjs:
+      footer: <https://github.com/code-cafes-nl>
+      logo: logo.svg
+      picture: logo.svg
+---
+
+## Slide with text
+
+This is some random text. Here is a [link](https://tudelft.nl).
+
+Here is some `in-line code`.
+
+Here is something I want to **emphasise** with bold.
+
+
+
+::: {.callout-note}
+This is a `.callout-note`. Callouts only work in revealjs format.
+:::
+
+::: {.callout-tip}
+This is a `.callout-tip`.
+:::
+
+::: {.callout-caution}
+A more serious callout.
+:::
+
+::: {.callout-warning}
+A more serious callout.
+:::
+
+::: {.callout-important}
+A more serious callout.
+:::
+
+
+## Inverted slide with text {.inverse}
+
+This is some random text. Here is a [link](https://tudelft.nl).
+
+Here is some `in-line code`.
+
+Here is something I want to **emphasise** with bold.
+
+::: {.callout-note}
+This is a callout.
+:::
+
+
+## Slide with bullets [and subtitle]{.slide-subtitle}
+
+- Bullet 1
+- Bullet 2
+- Bullet 3
+
+## Slide with <i class="nf nf-dev-r"></i>  Output
+
+```{r cars, echo = TRUE}
+summary(cars)
+```
+
+## Slide with Plot
+
+```{r pressure}
+plot(pressure)
+```
+

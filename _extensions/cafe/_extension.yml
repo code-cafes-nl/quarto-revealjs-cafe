@@ -1,0 +1,12 @@
+title: CAFE presentation template
+author: bbartholdy
+version: 1.0.0
+quarto-required: ">=1.6.0"
+contributes: 
+  formats:
+    revealjs:
+      logo: logo.svg
+      picture: logo.svg
+      theme: code-cafe.scss
+      template-partials:
+        - title-slide.html

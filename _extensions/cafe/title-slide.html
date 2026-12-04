@@ -1,0 +1,25 @@
+<section id="$idprefix$title-slide"$for(title-slide-attributes/pairs)$ $it.key$="$it.value$"$endfor$>
+  <!--<div style="width: 36%; height: 700px; transform: translate(0%, 60%) scale(0.905);">-->
+  <div class="columns" style="display: flex; justify-content: center; align-items: center; height: 90%;">
+    <div class="column" style="width: 72%;">
+    $if(title)$
+    <h1 class="title">$title$</h1>
+    $endif$
+    $if(subtitle)$
+    <p class="subtitle">$subtitle$</p>
+    $endif$
+    $for(author)$
+    <p class="author">$author$</p>
+    $endfor$
+    $for(institute)$
+    <p class="institute">$institute$</p>
+    $endfor$
+    $if(date)$
+    <p class="date">$date$</p>
+    $endif$
+  </div>
+  <div class="column" style="width: 30%; border-left: solid white 0px; padding: 0;">
+    <img src="$picture$" />
+  </div>
+  </div>
+</section>

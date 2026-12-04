@@ -1,0 +1,85 @@
+/*-- scss:defaults --*/
+
+// typeface
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&display=swap');
+@import "https://www.nerdfonts.com/assets/css/webfont.css";
+
+// colours
+$white: #fff;
+$black: #000;
+$primary: #521646;
+$secondary: #fcfe74;
+
+$body-bg: $primary;
+$body-color: $white;
+$navbar-fg: $body-color;
+$navbar-bg: $body-bg;
+$link-color: $secondary;
+$light-bg-text-color: $black;
+$light-bg-link-color: $primary;
+
+$font-family-sans-serif: "Atkinson Hyperlegible Mono", sans-serif;
+
+/*-- scss:rules --*/
+
+#title-slide {
+    .title {
+    font-size: 4.2rem;
+    }
+    .subtitle {
+        font-size: 3rem;
+        color: $secondary;
+    }
+}
+
+h1, h2, h3, h4 {
+    color: $secondary
+}
+
+.inverse {
+    background-color: $secondary !important;
+    color: $black;
+    .callout {
+    border-left-color: $primary !important;
+    }
+    .slide-subtitle {
+        color: $black;
+    }
+    .callout {
+        border-color: $primary !important;
+    }
+}
+
+.slide-subtitle {
+    font-weight: 400;
+    display: block;
+    color:  $secondary;
+}
+
+
+.callout {
+    border-color: $secondary !important;
+}
+
+.btn {
+    border: 2pt solid $secondary;
+}
+
+// ducks as list bullets
+
+ul {
+  --icon-size: 0.6em;
+  --gutter: .5em;
+  padding: 0 0 0 var(--icon-size);
+}
+
+ul li {
+  padding-left: var(--gutter);
+}
+
+ul li::marker {
+    content: "󰇥";
+    font-family: 'NerdFontsSymbols Nerd Font';
+    font-size: var(--icon-size);
+    color: $secondary;
+}
