@@ -1,6 +1,6 @@
 # CAFE presentation template
 
-Want your presentation to match your website (assuming you used the [website template]())?
+Want your presentation to match your website (assuming you used the [website template](https://github.com/code-cafes-nl/website_template))?
 
 Apply this extension to your Quarto presentations.
 
